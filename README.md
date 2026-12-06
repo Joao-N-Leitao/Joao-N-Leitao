@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hello! 👋
 
+Welcome to my projects portfolio. Enjoy exploring!
 <!--
 **Joao-N-Leitao/Joao-N-Leitao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
